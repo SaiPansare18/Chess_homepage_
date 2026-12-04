@@ -3,32 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ChessHub - Play Chess Online</title>
+    <title>ChessHub</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
     <header>
         <nav>
-            <a href="index.html" class="logo">
-                <img src="images/logo.svg" alt="ChessHub logo" width="36" height="36">
+            <div class="logo">
+                <img src="images/chess-assets/logo.svg" alt="logo" width="35">
                 <span>ChessHub</span>
-            </a>
+            </div>
 
             <ul id="navLinks">
                 <li><a href="#home">Play</a></li>
-                <li><a href="#preview">Board</a></li>
+                <li><a href="#board">Board</a></li>
                 <li><a href="#features">Puzzles</a></li>
                 <li><a href="#features">Learn</a></li>
                 <li><a href="#features">Tournaments</a></li>
             </ul>
 
-            <div class="auth">
-                <button id="loginBtn" class="btn-outline">Log In</button>
-                <button id="signupBtn" class="btn-green">Sign Up</button>
+            <div class="buttons">
+                <button id="loginBtn" class="login">Log In</button>
+                <button id="signupBtn" class="green">Sign Up</button>
             </div>
 
-            <button id="menuBtn" class="menu-btn">&#9776;</button>
+            <button id="menuBtn" class="menu">&#9776;</button>
         </nav>
     </header>
 
@@ -36,55 +36,46 @@
 
         <section id="home" class="hero">
             <h1>Play Chess Online</h1>
-            <p>Join millions of players. Play, learn and improve your game.</p>
-            <button id="playBtn" class="btn-green big">Play Now</button>
+            <p>Play, learn and improve your chess game</p>
+            <button id="playBtn" class="green big">Play Now</button>
         </section>
 
-        <section id="preview" class="preview">
-            <div id="board" class="board"></div>
-
-            <div class="preview-text">
+        <section class="preview">
+            <div id="board"></div>
+            <div class="text">
                 <h2>Try the Board</h2>
-                <p>Click on any square to select it. Click it again to unselect.</p>
-                <p id="message" class="message">No square selected.</p>
+                <p>Click on any square.</p>
+                <p id="message">No square clicked yet.</p>
             </div>
         </section>
 
         <section id="features" class="features">
-            <h2>Everything You Need to Get Better</h2>
-
+            <h2>Features</h2>
             <div class="cards">
-                <article class="card">
-                    <div class="icon">&#9823;</div>
-                    <h3>Play Online</h3>
-                    <p>Play live games against players from all over the world.</p>
-                </article>
-
-                <article class="card">
-                    <div class="icon">&#129513;</div>
-                    <h3>Puzzles</h3>
-                    <p>Solve daily puzzles and sharpen your tactics.</p>
-                </article>
-
-                <article class="card">
-                    <div class="icon">&#128218;</div>
-                    <h3>Lessons</h3>
-                    <p>Learn openings, strategy and endgames step by step.</p>
-                </article>
-
-                <article class="card">
-                    <div class="icon">&#127942;</div>
-                    <h3>Tournaments</h3>
-                    <p>Join tournaments and compete for the top spot.</p>
-                </article>
+                <div class="card">
+                    <h3>&#9823; Play Online</h3>
+                    <p>Play live games with players from all over the world.</p>
+                </div>
+                <div class="card">
+                    <h3>&#129513; Puzzles</h3>
+                    <p>Solve puzzles to get better at tactics.</p>
+                </div>
+                <div class="card">
+                    <h3>&#128218; Lessons</h3>
+                    <p>Learn openings and strategies step by step.</p>
+                </div>
+                <div class="card">
+                    <h3>&#127942; Tournaments</h3>
+                    <p>Join tournaments and win prizes.</p>
+                </div>
             </div>
         </section>
 
         <section class="cta">
-            <h2>Ready to Make Your First Move?</h2>
-            <p>Create a free account and start playing in seconds.</p>
-            <button id="playBtn2" class="btn-green big">Play Chess</button>
-            <button id="createBtn" class="btn-outline big">Create Account</button>
+            <h2>Ready to Play?</h2>
+            <p>Create a free account and start playing now.</p>
+            <button id="playBtn2" class="dark big">Play Chess</button>
+            <button id="createBtn" class="light big">Create Account</button>
         </section>
 
     </main>
@@ -93,32 +84,24 @@
         <div class="footer-links">
             <div>
                 <h4>Company</h4>
-                <ul>
-                    <li><a href="#">About Us</a></li>
-                    <li><a href="#">Careers</a></li>
-                    <li><a href="#">Blog</a></li>
-                </ul>
+                <a href="#">About Us</a><br>
+                <a href="#">Careers</a><br>
+                <a href="#">Blog</a>
             </div>
             <div>
                 <h4>Support</h4>
-                <ul>
-                    <li><a href="#">Help Center</a></li>
-                    <li><a href="#">Contact Us</a></li>
-                    <li><a href="#">Privacy Policy</a></li>
-                </ul>
+                <a href="#">Help</a><br>
+                <a href="#">Contact</a><br>
+                <a href="#">Privacy</a>
             </div>
             <div>
                 <h4>Follow Us</h4>
-                <div class="social">
-                    <a href="https://www.facebook.com" target="_blank">f</a>
-                    <a href="https://www.x.com" target="_blank">X</a>
-                    <a href="https://www.youtube.com" target="_blank">&#9654;</a>
-                    <a href="https://www.instagram.com" target="_blank">in</a>
-                </div>
+                <a href="https://www.facebook.com" target="_blank">Facebook</a><br>
+                <a href="https://www.instagram.com" target="_blank">Instagram</a><br>
+                <a href="https://www.youtube.com" target="_blank">YouTube</a>
             </div>
         </div>
-
-        <p class="copy">&copy; 2026 ChessHub. Made for a web design assignment, inspired by Chess.com.</p>
+        <p class="copy">&copy; 2026 ChessHub. All rights reserved.</p>
     </footer>
 
     <script src="js/script.js"></script>

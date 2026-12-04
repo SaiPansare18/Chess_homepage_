@@ -1,48 +1,129 @@
-# ChessHub - Chess Homepage (Chess_Homepage_YourName)
+# ♟️ ChessHub – Chess Homepage
 
-A responsive homepage inspired by Chess.com, made using HTML, CSS and JavaScript as a web fundamentals assignment.
-The logo and all images are original and made for this project.
+**A responsive chess website homepage inspired by Chess.com, built using HTML, CSS and JavaScript.**
 
-## Sections
-1. Navigation bar: logo, links, Log In and Sign Up buttons, mobile menu
-2. Hero section: heading, tagline, chess pattern background and Play Now button
-3. Chessboard preview: 8x8 board made with JavaScript, squares can be clicked
-4. Features: cards for Play Online, Puzzles, Lessons and Tournaments
-5. Call to action: Play Chess and Create Account buttons
-6. Footer: links, social icons and copyright
+Developed by **Sai Pansare** as part of an academic web development assignment.
 
-## JavaScript features
-- Mobile menu opens and closes with the menu button
-- Play Now, Sign Up, Log In and Create Account buttons show alert messages
-- Chessboard is created with a loop, and clicking a square highlights it and shows its name (like e4)
+---
 
-## Technologies
-- HTML5 (semantic tags: header, nav, main, section, article, footer)
-- CSS3 (Flexbox, Grid, hover effects, media query)
-- JavaScript
+## 📌 About the Project
 
-## How to run
-1. Download or clone this repository.
-2. Open the `Chess_Homepage_YourName` folder.
-3. Double-click `index.html` to open it in a browser (or use Live Server in VS Code).
+ChessHub is a modern, responsive chess website homepage inspired by the design and user experience of Chess.com.
 
-## Folder structure
-```
-Chess_Homepage_YourName/
+The project demonstrates fundamental web development concepts through a chess-themed interface, featuring a navigation bar, hero section, interactive chessboard preview, feature cards, call-to-action section and footer.
+
+The website uses an original ChessHub identity, with a dark-themed interface and green accents.
+
+## ✨ Features
+
+- **Navigation Bar:** ChessHub logo, navigation links, Login and Sign Up buttons.
+- **Hero Section:** Welcome heading, tagline and prominent Play Now button.
+- **Chessboard Preview:** An 8×8 chessboard displaying chess pieces with interactive square selection.
+- **Features Section:** Dedicated cards for:
+  - Play Online
+  - Puzzles
+  - Lessons
+  - Tournaments
+- **Call-to-Action:** Encourages visitors to play chess and create an account.
+- **Footer:** Company links, support links and social media links.
+- **Responsive Design:** Layout adapts to different screen sizes.
+- **JavaScript Interactions:** Interactive navigation, chessboard square selection and button responses.
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure and semantic elements |
+| CSS3 | Styling, layouts, responsiveness and hover effects |
+| JavaScript | Interactive elements and functionality |
+
+## 📂 Project Structure
+
+```text
+Chess_homepage_/
+│
 ├── index.html
+│
 ├── css/
 │   └── style.css
+│
 ├── js/
 │   └── script.js
+│
 ├── images/
 │   └── chess-assets/
-│       ├── logo.svg
-│       └── hero-bg.svg
+│
+├── screenshot/
+│   ├── Screenshot 2026-12-04 at 6.51.46 PM.png
+│   ├── Screenshot 2026-12-04 at 6.52.02 PM.png
+│   └── Screenshot 2026-12-04 at 6.52.16 PM.png
+│
 └── README.md
 ```
 
-## Screenshots
-Add your screenshots here (desktop and mobile view).
+## 🚀 How to Run the Project
 
-## Author
-Your Name
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/SaiPansare18/Chess_homepage_.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd Chess_homepage_
+   ```
+
+3. Open `index.html` in your browser.
+
+   Alternatively, use the **Live Server** extension in Visual Studio Code for local development.
+
+No additional dependencies or installations are required.
+
+## 📸 Screenshots
+
+### 1. Homepage and Hero Section
+
+![ChessHub Homepage](screenshot/Screenshot%202026-12-04%20at%206.51.46%20PM.png)
+
+### 2. Chessboard and Features Section
+
+![ChessHub Chessboard and Features](screenshot/Screenshot%202026-12-04%20at%206.52.02%20PM.png)
+
+### 3. Call-to-Action and Footer
+
+![ChessHub CTA and Footer](screenshot/Screenshot%202026-12-04%20at%206.52.16%20PM.png)
+
+## 🎯 Learning Outcomes
+
+Through this project, I explored and implemented:
+
+- Semantic HTML structure.
+- CSS Flexbox and Grid layouts.
+- Responsive web design using media queries.
+- CSS hover effects and styling.
+- DOM manipulation using JavaScript.
+- Basic event handling and user interactions.
+- Organizing a web development project into separate files.
+
+## 🔗 Project Links
+
+**GitHub Repository:**  
+https://github.com/SaiPansare18/Chess_homepage_
+
+---
+
+## 👨‍💻 Developer
+
+**Sai Pansare**
+
+B.Tech CSE (AI & ML)
+
+GitHub: [SaiPansare18](https://github.com/SaiPansare18)
+
+LinkedIn: [Sai Pansare](https://www.linkedin.com/in/sai-pansare/)
+
+---
+
+*© 2026 ChessHub. Developed for educational purposes.*
